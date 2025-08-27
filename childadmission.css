@@ -1,0 +1,40 @@
+body{
+    background-color: red;
+    color: white;
+}
+h1{
+    background-color: rgb(8, 4, 236);
+}
+p{
+    background-color: rgb(38, 19, 209);
+}
+h1, p{
+    margin: 1em auto;
+    text-align: center;
+    width: 700px;
+    border-radius: 20px;
+}
+form{
+    margin: 0 auto;
+    max-width: 500px;
+    min-width: 300px;
+    width: 60vw;
+}
+fieldset{
+    border: none;
+    border-bottom: 3px solid blueviolet;
+}
+fieldset:last-of-type{
+    border-bottom: none;
+}
+input, textarea, select{
+    width: 100%;
+    margin: 10px;
+    border-radius: 6px;
+    padding: 5px;
+}
+.inline{
+    width: unset;
+    margin: 0 0.5em 0 0;
+    vertical-align: middle;
+}

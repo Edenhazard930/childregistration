@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Child registration</title>
+    <link rel="stylesheet" href="./childadmission.css">
+</head>
+<body>
+    <h1>This form is strictly for parents and guardians.</h1>
+    <p>Please fill this form with your child's information.</p>
+    <form method="post" action="https://registersorinsasacademy.org">
+        <fieldset>
+        <label for="child's first name">Enter your child's first name:<input  id="student's-first-name" name="student,s-first-name" type="text" required placeholder="student's name"/></label>
+        <label for="child's last-name">Enter your child's last name:<input id="student's-last-name" type="text" name="" required placeholder="student's last name"/></label>
+        <label for="child's date-of-birth">Enter your child's date of birth:<input id="date-of-birth" name="date-of-birth" type="date" required placeholder="date of birth"/></label>
+        <label for="child's last-name">Enter your child's gender:<input id="last-name" type="text" name="gender" required placeholder="gender"/></label>
+        <label for="child's school and class">Enter your child's school and class.<input id="school-and-class" name="school-and-class"text required placeholder="School and class"/></label>
+        <label for="email">Enter your child's email:<input id="student's-email" type="email" name="student's-email" required placeholder="student's email"/></label>
+        <label for="password">Create a new password<input id="new-password"  name="password" type="password" minlength="8" pattern="[a-z0-9A-Z]{8,}" placeholder="New password"/></label>
+        </fieldset>
+        <fieldset>
+        <label for="first name">Enter your first name:<input  id="firstname"  name="first-name" type="text" required placeholder="First name"/></label>
+        <label for="last-name">Enter your last name:<input id="last-name" name="last-name" type="text" required placeholder="last name"/></label>
+        <label for="Relationship to student">What is your relationship with your child:<input id="relationship-with-student" name="relationship-with-student" type="text" required placeholder="Relationship with student"></label>
+        <label for="email">Enter your email:<input id="email"  name="email" type="email" placeholder="email"/></label>
+        <label for="home-address">Enter your home address:<input id="home-address" name="home-address" type="text" required placeholder="Address"></label>
+    </fieldset>
+    <fieldset>
+        <label>What is your child's program of interest?</label>
+        <select>
+            <option value="">Select one</option>
+            <option value="1">Scratch programming (Beginners)</option>
+            <option value="2">Animation</option>
+            <option value="3">Software development (Advanced)</option>
+            <option value="4">Robotics (If applicable)</option>
+            <option value="5">Others (Please specify)</option>
+        </select>
+        <label>What is your preferred class mode?</label>
+        <select>
+            <option value="">Select one</option>
+            <option value="1">Online (Google meet)</option>
+            <option value="2">Onsite (From Summer 2026)</option>
+        </select>
+        <label for="preferred-class-days">What are your preferred class days?</label>
+        <select>
+            <option value="">Select one</option>
+            <option value="1">Tue-Thur-Sat (10:00 AM-12:00 noon WAT)</option>
+            <option value="2">Mon-Wed-Fri (10:00 AM-12:00 noon WAT)</option>
+        </select>
+        </fieldset>
+      <fieldset>
+        <label>Does the student have a laptop/desktop?</label>
+        <select>
+            <option value="">Select one</option>
+            <option value="1">Yes</option>
+            <option value="2">No</option>
+            </select>
+            <label>Does the student have access to internet?</label>
+            <select>
+                <option value="">Select one</option>
+                <option value="1">Yes</option>
+                <option value="2">No</option>
+            </select>
+            <label>Any software installed?<textarea width="10px" height="20px" placeholder="Optional"></textarea></label>
+      </fieldset>
+      <fieldset>
+       <label>Any medical conditions, allergies or special needs we should know about?
+           Emergency contat number<input type="number"></label>
+       </fieldset>
+    <fieldset>
+    <legend>Account type (required)</legend>
+    <label for="Beginner-account">Ages 3-6<input type="radio" name="account-type"/></label>
+    <label for="Intermediate-account">Ages 6-10<input type="radio" name="account-type"/></label>
+    <label for="Advanced-account">Ages 10+<input type="radio" name="account-type"/></label>
+    </fieldset>
+    <fieldset>
+        <label>Upload a profile ficture:<input type="file"></label>
+    </fieldset>
+    <fieldset>
+        <label for="payment-option">Select your payment option:</label>
+        <select>
+            <option value="">Select one</option>
+            <option value="1">Full payment</option>
+            <option value="2">Installment</option>
+        </select>
+        <label for="Amount paid">Amount paid<input type="text"></label>
+    </fieldset>
+    <fieldset>
+        <label for="photo-video-consent" required><input type="checkbox" class="inline">Allow Sorinsas Academy to use images/videos from class activities for educational & promotional purposes</label><br>
+        <label for="Terms and conditions"><input type="checkbox" required class="inline">I accept the<a href="https://registersorinsasacademy.org"> terms and condition</a></label>
+    </fieldset>
+    <input type="submit" value="Submit"/>
+    </form>
+</body>
+</html>
